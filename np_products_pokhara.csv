@@ -1,0 +1,21 @@
+product_id,product_name,product_category,SKU,brand,manufacturing_city,product_type,size,color,unit_cost,unit_price,stock_quantity,launch_date
+5521,Smartphone Everest,Gadgets,468432,Annapurna Smart,Biratnagar,Standard,Medium,Grey,43312.6,81271.08,205,2023-07-30
+5737,Laptop Annapurna,Home Appliance,707812,EverestElectro,Pokhara,Budget,Medium,Blue,11694.73,5440.04,419,2023-11-14
+5740,Bluetooth Madal Speaker,Electronics,327645,HimalTech,Pokhara,Budget,Small,Silver,35848.44,36682.42,98,2023-02-01
+5660,Smartwatch NepalFit,Gadgets,636507,Annapurna Smart,Pokhara,Premium,Large,White,37582.76,42826.03,386,2023-06-07
+5411,LED TV Himalayan 50inch,Home Appliance,886667,GurkhaHome,Pokhara,Standard,Large,White,27175.45,56052.58,133,2023-10-12
+5678,Gaming Mouse Yeti,Gadgets,405073,EverestElectro,Pokhara,Premium,Small,Silver,44977.32,92386.28,410,2023-11-01
+5626,Mechanical Keyboard Himal,Electronics,227309,Annapurna Smart,Kathmandu,Premium,Large,Blue,56258.92,37902.87,226,2023-10-13
+5513,Wireless Earbuds Gorkha,Fitness,429588,Annapurna Smart,Biratnagar,Premium,Small,White,55757.41,37960.55,197,2023-05-24
+5859,Portable SSD Mustang,Electronics,763927,Annapurna Smart,Dhangadhi,Premium,Small,Grey,28697.84,75062.62,167,2023-01-19
+5136,Tablet Pokhara Pro,Electronics,988266,EverestElectro,Butwal,Budget,Small,White,9454.57,47960.7,391,2023-01-18
+5811,Mixer Grinder Kaski,Electronics,564008,EverestElectro,Butwal,Budget,Large,Black,59135.95,26337.46,112,2023-09-14
+5076,Air Fryer Sauraha,Electronics,820801,NepalGadgets,Biratnagar,Premium,Small,Black,50817.19,47981.75,238,2023-03-19
+5636,Rice Cooker Everest,Fitness,446699,GurkhaHome,Biratnagar,Standard,Medium,Blue,10105.77,18381.42,409,2023-06-24
+5973,Vacuum Cleaner Machhapuchhre,Fitness,435842,HimalTech,Butwal,Standard,Large,Silver,55487.99,21756.76,98,2023-07-13
+5938,Water Purifier Begnas,Gadgets,486594,Annapurna Smart,Butwal,Standard,Large,Blue,52584.09,52344.94,376,2023-04-23
+5899,Fitness Band Seti,Home Appliance,872608,NepalGadgets,Kathmandu,Standard,Large,Blue,32573.77,44797.92,306,2023-04-24
+5280,Digital Camera Mardi,Fitness,760775,HimalTech,Chitwan,Premium,Large,Blue,36702.7,91910.36,273,2023-08-10
+5883,Gaming Console Hetauda,Fitness,791519,NepalGadgets,Dhangadhi,Budget,Medium,Blue,25743.15,39427.42,190,2023-06-15
+5761,Home Robot Cleaner Pokhara,Home Appliance,143925,EverestElectro,Pokhara,Standard,Large,Grey,6121.41,60155.89,264,2023-11-15
+5319,Mini Projector Fewa,Fitness,237023,Annapurna Smart,Chitwan,Premium,Large,Grey,22106.24,65065.11,484,2023-05-12
